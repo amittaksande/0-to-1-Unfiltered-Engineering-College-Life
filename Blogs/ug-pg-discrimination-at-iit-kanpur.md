@@ -91,7 +91,7 @@ More insights from IIT about 1)Msc 2)Phd 3)*placements the hidden game* and over
 
 **Raising a concern is not about creating divisions between UG and PG students. It is about making sure that such divisions do not become a part of our culture.**
 
-**I genuinely believe many/ lot off UG students are very welcoming and supportive. It would be unfair to judge an entire community because of the actions of a few...UG or PG should never matter more than the person and the effort they bring to the table.**
+**I genuinely believe many/lot off UG students are very welcoming and supportive. It would be unfair to judge an entire community because of the actions of a few. I know some UG students might disagree with my views but honestly my intention is not to hurt or disrespect anyone. I genuinely respect your hard work and the achievement of cracking JEE Advanced.I am simply sharing the feelings I have been experiencing over the past few months. I also understand that discrimination can exist from our side too. M.Sc. students facing differential treatment from M.Tech students during placements.This is not about blaming anyone or creating UG-PG divisions. It's simply about raising a concern and hoping for equal respect dignity and opportunities for everyone.UG or PG should never matter more than the person and the effort they bring to the table.**
 
 > **In an act of discrimination the person committing it is responsible for their actions. But those who witness it, understand that it is wrong and still choose to support it or remain silent are equally responsible. Sometimes their silence and support cause even greater harm than the original act.**
 
