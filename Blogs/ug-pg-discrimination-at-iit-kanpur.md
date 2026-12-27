@@ -20,11 +20,13 @@ I personally messaged multiple times to another UG student to confirm whether th
 
 However something still I did not feel right. So the PG POC and I personally approached to the UG POC to understand did u had any other planning. That was time when we were told that they were not going ahead with our plan and had decided to do something else and he told us when everything was plan and after approaching from our side .And this happened just ONE DAY before the event.
 
+> **My school Teacher used to say this line to me everytime : Even if work (event) has been conducted and completed that does not make it successful or justify the way it was carried out. bcz intention was not good and karma always back... in its own form**
+ 
 ## The Real Disappointment: Lack of Communication
 
 Honestly I am not disappointed simply because our plan was not selected. Plans can change. New ideas can come up and sometimes a different approach can be better.
 
-**The real disappointment was the lack of communication and the way our efforts were treated.**
+**The real disappointment was the lack of communication and the way our efforts were treated from SOME UGs**
 
 If there was already another plan then why were we not informed earlier? Why were we allowed to spend four days working on something that was apparently not going to be used..? At the very least someone could have informed us that there were concerns or that another plan was being considered.
 
@@ -44,13 +46,15 @@ I have also heard similar concerns from PG seniors regarding placement-related r
 
 I know that many students preparing for GATE work extremely hard with the hope of getting into IITs and experiencing the same opportunities as other students. Imagine joining an institute with so much excitement only to feel that your background somehow makes you less valued.
 
+The real picture of placement will come in part 2 how even Msc student get discrimination from few (M.tech and B.tech student) 
+
 ## This Is Not About All UG Students
 
 I also want to make one thing very clear. This is not about all UG students.
 
 I have met some genuinely wonderful UG students who are extremely helpful and collaborative. I was also part of the ELS Anchoring Club where I was the only PG anchor among more than 15+ UG students and UG+PG freshers. The coordinator S\*\*\*\*l from Electrical was very supportive and I always felt welcomed there.Experiences like these remind me that the problem is not UG or PG as a whole. It is the attitude and behaviour of certain individuals that creates this gap. Unfortunately the actions of a few people can make an entire group feel unwelcome.
 
-I also want to clarify that I have no complaints against Srishti Ji who is a very kind person or Utsav Ji or our manager Amisha Ma'am. She has always been supportive and tries to provide equal opportunities to everyone. I genuinely feel that they may not even be aware of what happened behind the scenes. Still always been greatful for the opportunity they provided us to improve ourself.
+I also want to clarify that I have no complaints against manager and ppl of out***** cell who have been kind, supportive, and fair throughout the process. They have always tried to provide equal opportunities to everyone.I will always remain grateful for the opportunities provided to us to learn and improve ourselves.
 
 ## Why I Am Speaking Up
 
@@ -72,6 +76,11 @@ Raise your voice when you feel something is unfair. Do not assume that you are t
 
 If anyone feels that something I have shared is not factually correct or sees things differently please feel free to reach out to. I am always open to listening and understanding other perspectives. I might be wrong in some aspects too. As someone who occasionally reads philosophy I understand that not everyone has the same mindset or shares the same opinions on every topic. I genuinely respect that and believe that healthy discussions help us understand each other better.**&#x20;Sometimes communication is not just about sharing information. It is also about showing basic respect for another person's time and efforts.**
 
+### Part 1: End.
+
+### Part 2: Coming Soon...
+More insights from IIT (about 1)Msc 2)Phd 3)*placements the hidden game* and overall activities) backed by factual data, statistics and evidence and from student who face .
+
 ## Personal Note
 
 **I am fully aware of the consequences I might have to face after posting this. It could mean being removed from the Outreach Cell or facing backlash from some UG students. But I want to make one thing clear: I never joined any club or volunteered just to add a position to my resume. I genuinely loved the work and enjoyed contributing my time where I can enjoy myself.**
@@ -83,6 +92,10 @@ If anyone feels that something I have shared is not factually correct or sees th
 **Raising a concern is not about creating divisions between UG and PG students. It is about making sure that such divisions do not become a part of our culture.**
 
 **UG or PG should never matter more than the person and the effort they bring to the table.**
+
+> **In an act of discrimination the person committing it is responsible for their actions. But those who witness it, understand that it is wrong and still choose to support it or remain silent are equally responsible. Sometimes their silence and support cause even greater harm than the original act.**
+<br>
+> **Sooner or later everyone faces the consequences of their actions—not only for what they have done but also for what they have knowingly supported. Karma doesn't forget either.**
 
 **.**
 
