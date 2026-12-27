@@ -79,7 +79,7 @@ If anyone feels that something I have shared is not factually correct or sees th
 ### Part 1: End.
 
 ### Part 2: Coming Soon...
-More insights from IIT (about 1)Msc 2)Phd 3)*placements the hidden game* and overall activities) backed by factual data, statistics and evidence and from student who face .
+More insights from IIT about 1)Msc 2)Phd 3)*placements the hidden game* and overall activities... backed by factual data, statistics and evidence and from student who face .
 
 ## Personal Note
 
@@ -94,7 +94,8 @@ More insights from IIT (about 1)Msc 2)Phd 3)*placements the hidden game* and ove
 **UG or PG should never matter more than the person and the effort they bring to the table.**
 
 > **In an act of discrimination the person committing it is responsible for their actions. But those who witness it, understand that it is wrong and still choose to support it or remain silent are equally responsible. Sometimes their silence and support cause even greater harm than the original act.**
-**Sooner or later everyone faces the consequences of their actions—not only for what they have done but also for what they have knowingly supported. Karma doesn't forget either.**
+
+**Sooner or later everyone faces the consequences of their actions—not only for what they have done but also for what they have knowingly supported. Karma doesn't forget either**
 
 **.**
 
