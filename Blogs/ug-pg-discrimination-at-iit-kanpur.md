@@ -1,4 +1,4 @@
-# Hi Everyone! (UG–PG Discrimination at IIT Kanpur)
+# 👋Hi Everyone...! (About UG–PG Discrimination at IIT Kanpur)
 
 I am a first-year M.Tech student at IIT Kanpur from the Y26 batch. When I joined IITK I was genuinely excited to explore the different opportunities that the institute offers. During my B.Tech I could not participate in many social activities or explore different clubs because of various limitations. So when I came here I wanted to make the most of these two years.
 
@@ -34,7 +34,7 @@ I genuinely do not understand why such a communication gap exists between some U
 
 ## The Role of PG Representatives
 
-I also want to mention our PG POC here. He holds the same position and responsibility as the UG POC. However I felt that he was hesitant to speak up because he did not want to create any disagreement with the UG members. He is a very humble person who respects everyone and I appreciate that quality. But I also feel that PG representatives should be able to express their opinions confidently without feeling that they are somehow in a weaker position.
+I also want to mention our PG POC here. He holds the same position and responsibility as the UG POC. However I felt that he was hesitant to speak up because he did not want to create any disagreement with the UG members. He is a very humble person who respects everyone and I appreciate that quality. But I also feel that PG representatives should be able to express their opinions confidently without feeling that they are somehow in a weaker position.But he told me that he dont want to disturb manager let it be whatever is happening ...even he feel bad abour our effort that he dont clarify earlier
 
 ## Is This Limited to Clubs and Extracurricular Activities?
 
