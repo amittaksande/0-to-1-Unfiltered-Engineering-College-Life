@@ -34,7 +34,7 @@ I genuinely do not understand why such a communication gap exists between some U
 
 ## The Role of PG Representatives
 
-I also want to mention our PG POC here. He holds the same position and responsibility as the UG POC. However I felt that he was hesitant to speak up because he did not want to create any disagreement with the UG members. He is a very humble person who respects everyone and I appreciate that quality. But I also feel that PG representatives should be able to express their opinions confidently without feeling that they are somehow in a weaker position.But he told me that he dont want to disturb manager let it be whatever is happening ...even he feel bad abour our effort that he dont clarify earlier
+I also want to mention our PG POC here. He holds the same position and responsibility as the UG POC. However I felt that he was hesitant to speak up because he did not want to create any disagreement with the UG members. He is a very humble person who respects everyone and I appreciate that quality. But I also feel that PG representatives should be able to express their opinions confidently without feeling that they are somehow in a weaker position.But he told me that he dont want to disturb manager let it be whatever is happening ...even he feel bad aboutt our effort that he dont clarify earlier from other UG guy but the thing is that everything was shared and communicated with manager already
 
 ## Is This Limited to Clubs and Extracurricular Activities?
 
