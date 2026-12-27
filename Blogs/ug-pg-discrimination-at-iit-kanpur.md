@@ -79,7 +79,7 @@ If anyone feels that something I have shared is not factually correct or sees th
 ### Part 1: End.
 
 ### Part 2: Coming Soon...
-More insights from IIT about 1)Msc 2)Phd 3)*placements the hidden game* and overall activities... backed by factual data, statistics and evidence and from student who face .
+More insights from IIT about 1)Msc 2)Phd 3)*placements the hidden game* and overall activities... backed by factual data, statistics and evidence and from students who face .
 
 ## Personal Note
 
